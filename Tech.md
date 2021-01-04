@@ -71,10 +71,9 @@ We have different casings for the same file types. For example:
 * types/Question
 
 
-***
+<H1> Not related \ unused files and folders should be removed </H1>
 
-
-<H3> Unnecessary files and folders should be removed. I don't think `reporting` is needed in our codebase </H3>
+Mike's comment: _I don't think `reporting` is needed in our codebase_
 
 
 ***

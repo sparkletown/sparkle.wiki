@@ -72,7 +72,7 @@ I think we should have a component structure and convention. Ex:
 * *render / return*
 
 render structure: Ex:
-* *renderMethod()* or *<MiniComponent />*
+* *renderMethod()* or `<MiniComponent />`
 
 ***
 

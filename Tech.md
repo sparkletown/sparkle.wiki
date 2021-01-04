@@ -6,7 +6,6 @@ We should stick to one way of organizing our folder and component's structure.
 Utils have files with .tsx file extension, which I think is inappropriate.
 We have validation.js and wdyr.js files at the top level of src
 
-
 <H1> Styles </H1>
 Currently we both use Styled-Components and scss across our codebase. I think we should stick to one and remove the other(Personally, I prefer styled-components because they allow you to pass variables to your styles from the component)
 
@@ -63,3 +62,5 @@ I think we should have a component structure and convention. Ex:
 render structure: Ex:
 
 - *renderMethod()* or *<MiniComponent />*
+
+Mike's comment: _I vote for using `MiniComponent` approach as it is easier to read and understand components when they are small and decoupled._

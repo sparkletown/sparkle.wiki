@@ -1,0 +1,45 @@
+<H1> With all the modals and other UI modules, we should think of the most efficient way of how to design them. Maybe we should store their in redux? </H1>
+
+
+<H1> Folder structure(Pages, Components, Templates, Organisms, Molecules, Atoms) </H1>
+We should stick to one way of organizing our folder and component's structure.
+Utils have files with .tsx file extension, which I think is inappropriate.
+We have validation.js and wdyr.js files at the top level of src
+
+
+<H1> Styles </H1>
+Currently we both use Styled-Components and scss across our codebase. I think we should stick to one and remove the other(Personally, I prefer styled-components because they allow you to pass variables to your styles from the component)
+
+
+<H1> Data fetching & selectors in components </H1>
+We have a lot of ambiguity about how we interact with data in our app.
+For example:
+ -- `useConnects` in components with different ways of solving the issue, when there is no needed data(like a venue id)
+ -- firestore direct pushes in `actions` and components
+
+
+<H1> Merging flow </H1>
+We should have a well-defined merging flow to avoid misunderstandings.
+
+
+<H1> Branch and commit naming </H1>
+['feat' | 'bug' | 'impr']/[branch description] as an example of branch naming. Should be solidified as a regexp rule
+[GITHUB_BOARD_TICKET_NUMBER]: [Commit extensive description in present simple] - commit naming example. Should be solidified as a regexp rule
+
+
+<H1> Merging vs rebasing </H1>
+I vote for rebasing as it helps in keeping the history clean. Also, one should rebase his branch with staging every day to avoid having lots of conflicts. After we discuss this one, I could write the perfect flow of working on a feature(As I see it)
+
+
+<H1> Casing for different types of files(Service, Component, Util functions, Styles, Types) </H1>
+I think the least important, but still. We have different casings to the same file types. For example:
+-- types/utility, types/forms, types/Role, types/Question .....
+
+
+<H3> Unnecessary files and folders should be removed. I don't think `reporting` is needed in our codebase </H3>
+
+
+<H3> Replace js with ts. At least `src` folder should not contain js files </H3>
+
+
+<H3> Proper loading and error logic across the app. Preferably happening somewhere in a data layer, so that you don't manage it in every component </H3>

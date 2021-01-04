@@ -1,0 +1,1 @@
+There are images all accross the project. Some of them are in component directories, others are in `public` folder. We should unify them and keep it simple in one place easy to add / remove. Also we should clean up the unnecessary ones.

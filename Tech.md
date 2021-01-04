@@ -14,8 +14,9 @@ Mike's comment: _Personally, I prefer styled-components because they allow you t
 <H1> Data fetching & selectors in components </H1>
 We have a lot of ambiguity about how we interact with data in our app.
 For example:
- -- `useConnects` in components with different ways of solving the issue, when there is no needed data(like a venue id)
- -- firestore direct pushes in `actions` and components
+
+* `useConnects` in components with different ways of solving the issue, when there is no needed data(like a venue id)
+* firestore direct pushes in `actions` and components
 
 
 <H1> Merging flow </H1>
@@ -25,8 +26,9 @@ We should have a well-defined merging flow to avoid misunderstandings.
 <H1> Branch and commit naming </H1>
 
 Mike's comment:
--- _['feat' | 'bug' | 'impr']/[branch description] as an example of branch naming. Should be solidified as a regexp rule_
--- _[GITHUB_BOARD_TICKET_NUMBER]: [Commit extensive description in present simple] - commit naming example. Should be solidified as a regexp rule_
+
+*  _['feat' | 'bug' | 'impr']/[branch description] as an example of branch naming. Should be solidified as a regexp rule_
+*  _[GITHUB_BOARD_TICKET_NUMBER]: [Commit extensive description in present simple] - commit naming example. Should be solidified as a regexp rule_
 
 
 <H1> Merging vs rebasing </H1>
@@ -38,7 +40,11 @@ Mike's comment: _I vote for rebasing as it helps in keeping the history clean. A
 
 <H1> Casing for different types of files(Service, Component, Util functions, Styles, Types) </H1>
 We have different casings for the same file types. For example:
--- types/utility, types/forms, types/Role, types/Question .....
+
+* types/utility
+* types/forms
+* types/Role
+* types/Question
 
 
 <H3> Unnecessary files and folders should be removed. I don't think `reporting` is needed in our codebase </H3>

@@ -43,3 +43,7 @@ I think the least important, but still. We have different casings to the same fi
 
 
 <H3> Proper loading and error logic across the app. Preferably happening somewhere in a data layer, so that you don't manage it in every component </H3>
+
+<H1>Assets (Icons, Images, default avatars...) </H1>
+
+There are images all accross the project. Some of them are in component directories, others are in public folder. We should unify them and keep it simple in one place easy to add / remove. Also we should clean up the unnecessary ones.

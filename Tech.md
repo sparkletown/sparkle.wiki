@@ -47,3 +47,19 @@ I think the least important, but still. We have different casings to the same fi
 <H1>Assets (Icons, Images, default avatars...) </H1>
 
 There are images all accross the project. Some of them are in component directories, others are in public folder. We should unify them and keep it simple in one place easy to add / remove. Also we should clean up the unnecessary ones.
+
+<H1>Component structure</H1>
+
+I think we should have a component structure and convention. Ex:
+
+- *hooks*
+
+- *variables*
+
+- *functions*
+
+- *render / return*
+
+render structure: Ex:
+
+- *renderMethod()* or *<MiniComponent />*

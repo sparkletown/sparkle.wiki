@@ -22,15 +22,21 @@ For example:
 <H1> Merging flow </H1>
 We should have a well-defined merging flow to avoid misunderstandings. 
 
+***
+
 Mike's comment: 
 
 Depending on the CI\CD strategy we choose, we could end up with 2 flows(normal | hotfix). 
 
-* Normal: Feat branch => Staging => Production
+* Normal: feat|impr|fix branch => Staging => Production
 * Hotfix: hotfix branch => Prod && hotfix branch => Staging
 
 
 <H1> Branch and commit naming </H1>
+Well-defined rules for this can help keep everything tidy and understandable by all parties
+
+***
+
 
 Mike's comment:
 

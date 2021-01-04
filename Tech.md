@@ -66,17 +66,13 @@ There are images all accross the project. Some of them are in component director
 <H1>Component structure</H1>
 I think we should have a component structure and convention. Ex:
 
-- *variables*
-
-- *hooks*
-
-- *functions*
-
-- *render / return*
+* *variables*
+* *hooks*
+* *functions*
+* *render / return*
 
 render structure: Ex:
-
-- *renderMethod()* or *<MiniComponent />*
+* *renderMethod()* or *<MiniComponent />*
 
 ***
 

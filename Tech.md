@@ -27,7 +27,18 @@ We should have a well-defined merging flow to avoid misunderstandings.
 
 Mike's comment:
 
-*  _['feat' | 'bug' | 'impr']/[branch description] as an example of branch naming. Should be solidified as a regexp rule_
+I suggest having only 4 allowed terms in commits, branches, PR names:
+
+* Improvement | IMPR - Refactoring 
+* Fix | FIX - bug fix
+* Hotfix | HOTFIX - Direct bugfix to production(hopefully, the rarest one)
+* Feature | FEAT - New feature / Behavior change of an old feature
+
+
+Example: 
+
+
+*  _[GITHUB_BOARD_TICKET_NUMBER]/['feat' | 'fix' | 'impr' | 'hotfix']/[short branch description] as an example of branch naming. Should be solidified as a regexp rule_
 *  _[GITHUB_BOARD_TICKET_NUMBER]: [Commit extensive description in present simple] - commit naming example. Should be solidified as a regexp rule_
 
 

@@ -6,6 +6,8 @@ We have validation.js and wdyr.js files at the top level of src
 <H1> Styles </H1>
 Currently we both use Styled-Components and scss across our codebase. I think we should stick to one and remove the other
 
+***
+
 Mike's comment: _Personally, I prefer styled-components because they allow you to pass variables to your styles from the component_
 
 
@@ -21,12 +23,16 @@ We should have a well-defined merging flow to avoid misunderstandings.
 
 
 <H1> Branch and commit naming </H1>
+
 Mike's comment:
-_['feat' | 'bug' | 'impr']/[branch description] as an example of branch naming. Should be solidified as a regexp rule_
-_[GITHUB_BOARD_TICKET_NUMBER]: [Commit extensive description in present simple] - commit naming example. Should be solidified as a regexp rule_
+-- _['feat' | 'bug' | 'impr']/[branch description] as an example of branch naming. Should be solidified as a regexp rule_
+-- _[GITHUB_BOARD_TICKET_NUMBER]: [Commit extensive description in present simple] - commit naming example. Should be solidified as a regexp rule_
 
 
 <H1> Merging vs rebasing </H1>
+
+***
+
 Mike's comment: _I vote for rebasing as it helps in keeping the history clean. Also, one should rebase his branch with staging every day to avoid having lots of conflicts. After we discuss this one, I could write the perfect flow of working on a feature(As I see it)_
 
 
@@ -65,5 +71,7 @@ I think we should have a component structure and convention. Ex:
 render structure: Ex:
 
 - *renderMethod()* or *<MiniComponent />*
+
+***
 
 Mike's comment: _I vote for using `MiniComponent` approach as it is easier to read and understand components when they are small and decoupled._

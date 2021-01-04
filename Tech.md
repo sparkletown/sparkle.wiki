@@ -52,9 +52,9 @@ There are images all accross the project. Some of them are in component director
 
 I think we should have a component structure and convention. Ex:
 
-- *hooks*
-
 - *variables*
+
+- *hooks*
 
 - *functions*
 

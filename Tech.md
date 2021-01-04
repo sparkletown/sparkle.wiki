@@ -47,13 +47,25 @@ We have different casings for the same file types. For example:
 * types/Question
 
 
+***
+
+
 <H3> Unnecessary files and folders should be removed. I don't think `reporting` is needed in our codebase </H3>
+
+
+***
 
 
 <H3> Replace js with ts. At least `src` folder should not contain js files </H3>
 
 
+***
+
+
 <H3> Proper loading and error logic across the app. Preferably happening somewhere in a data layer, so that you don't manage it in every component </H3>
+
+
+***
 
 
 <H1> With all the modals and other UI modules, we should think of the most efficient way of how to design them. Maybe we should store their in redux? </H1>
